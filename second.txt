@@ -1,1 +1,3 @@
+I'm chaging again
+This is new change to test git
 Chainging contents after a year for the second text file
